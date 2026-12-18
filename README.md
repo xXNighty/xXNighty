@@ -24,3 +24,7 @@
 <a href="https://github.com/xXNighty/yolo-llm-safety-inspector">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=xXNighty&repo=yolo-llm-safety-inspector&theme=radical" />
 </a>
+
+<a href="https://github.com/xXNighty/Indoor_inspection_robot_scheduling_system">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=xXNighty&repo=Indoor_inspection_robot_scheduling_system&theme=radical" />
+</a>
